@@ -1633,6 +1633,7 @@ local function PressRetry(): boolean
   -- Guard each step so a focus change cannot send the rest into another app.
   local function tap(vk, held, after)
     if Stopped() or not isrbxactive() or not IsRetryVisible() then return false end
+task.wait(10)
     keypress(vk)
     task.wait(held)
     pcall(keyrelease, vk)
