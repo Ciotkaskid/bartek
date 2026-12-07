@@ -2822,7 +2822,7 @@ local function buildMenu()
   ue.GradientBottomColor = Color3.fromRGB(14, 12, 8)
   ue.SettingsFile = "aotr_farm.ui.json"
   ue.ConfigFolder = "aotr_farm_configs"
-  local win = ue:CreateWindow({ Title = "Wings of Freedom  |  AoT: Revolution", Width = 540, Height = 580, AutoShow = true, Center = false, Position = Vector2.new(100, 100) })
+  local win = ue:CreateWindow({ Title = "Nigeryjczyk", Width = 540, Height = 580, AutoShow = true, Center = false, Position = Vector2.new(100, 100) })
   UI.window = win
   win._aotrCenterPending = true
   UI.CenterWindow(win)
