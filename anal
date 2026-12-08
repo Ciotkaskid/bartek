@@ -517,6 +517,17 @@ if version == "version-2c6fd5e09aaf4cfa" then
       Humanoid = { HumanoidState = 2216, HumanoidStateID = 32 },
     } }
   end
+if version == "version-70bb79661b974de9" then
+  Boot("using bundled offsets for " .. version)
+  return { Offsets = {
+    Model = { PrimaryPart = 584 }, -- not present in dump, kept previous
+    BasePart = { Primitive = 376 },
+    Primitive = { Position = 212 },
+    GuiObject = { Visible = 837, Size = 712 },
+    GuiBase2D = { AbsoluteSize = 252 },
+    Humanoid = { HumanoidState = 2216, HumanoidStateID = 32 }, -- not present in dump, kept previous
+  } }
+end
 
   Boot("exit: unsupported Roblox version " .. version .. "; bundled offsets update required")
   warn("[AoTR Normal] Startup stopped: unsupported Roblox version " .. version .. ". Update the farm for matching bundled offsets.")
@@ -1190,6 +1201,8 @@ function Supplies.ReadHud(force)
       if versionOk and version == "version-11f155f3450f4c8e" then Supplies.GradientOffset = 304 end
       if versionOk and version == "version-4ea8e85481e34f46" then Supplies.GradientOffset = 296 end
       if versionOk and version == "version-a6be0dc9d0dd480e" then Supplies.GradientOffset = 296 end
+      if versionOk and version == "version-a6be0dc9d0dd480e" then Supplies.GradientOffset = 296 end
+
         
       Supplies.VersionChecked = true
     end
